@@ -1,9 +1,9 @@
 cask "waffle" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "67eb73d85de7b6194087a6169de6584a44b976bd57fad0bcd16f1c3007bfa322",
-         intel: "55c6f2df863084a4e80a0cee86030498ba82ac223b247beec3b55a986cd5e05c"
+  version "1.2.0"
+  sha256 arm:   "16c674bcf616260dc2915a69af3588b4bcc79343cd6ecbf1ae0428245599e18c",
+         intel: "655f43f179e36229cc66b16947497a350bedf75d3b820b04bc79c7aa7e5f4e61"
 
   url "https://github.com/dev-weiqi/waffle/releases/download/v#{version}/Waffle-server-mac-#{arch}.dmg"
   name "Waffle"
